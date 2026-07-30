@@ -1,0 +1,4 @@
+interface:
+  display_name: "微博文稿改写"
+  short_description: "把现有文章改成可直接发布的微博短文、长文或双版本成稿"
+  default_prompt: "Use $weibo-rewriter to turn this draft into a publish-ready Weibo post in the requested format."
